@@ -7,6 +7,10 @@ Hi all! My name is Sara, I am currently a fourth year biochemistry specialist an
 # Journal entries 
 1.1 [Initial Account Set-Up](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/Initial-account-set%E2%80%90up)
 
+## Assignment 1
+
 2.1 [Choosing a dataset](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/2.1-Choosing-a-data-set-for-assignment-1)
 
 2.2 [Getting started with downloading and cleaning A1 dataset](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/2.2-Getting-started-%E2%80%90-Importing-and-cleaning-the-data)
+
+## Assignment 2

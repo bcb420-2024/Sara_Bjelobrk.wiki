@@ -14,3 +14,4 @@ Hi all! My name is Sara, I am currently a fourth year biochemistry specialist an
 2.2 [Getting started with downloading and cleaning A1 dataset](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/2.2-Getting-started-%E2%80%90-Importing-and-cleaning-the-data)
 
 ## Assignment 2
+3.1 [Differential expression analysis for assignment 2](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/3.1-Differential-expression-analysis-for-assignment-2)

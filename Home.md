@@ -15,3 +15,4 @@ Hi all! My name is Sara, I am currently a fourth year biochemistry specialist an
 
 ## Assignment 2
 3.1 [Differential expression analysis for assignment 2](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/3.1-Differential-expression-analysis-for-assignment-2)
+3.2 [ORA for assignment 2](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/3.1-ORA-for-assignment-2)

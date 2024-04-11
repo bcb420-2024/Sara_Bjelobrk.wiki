@@ -17,3 +17,6 @@ Hi all! My name is Sara, I am currently a fourth year biochemistry specialist an
 3.1 [Differential expression analysis for assignment 2](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/3.1-Differential-expression-analysis-for-assignment-2)
 
 3.2 [ORA for assignment 2](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/3.1-ORA-for-assignment-2)
+
+## Assignment 3
+4.1 [Non-thresholded Gene Set GSEA](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/4.1-Non%E2%80%90thresholded-gene-set-GSEA)

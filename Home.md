@@ -22,3 +22,5 @@ Hi all! My name is Sara, I am currently a fourth year biochemistry specialist an
 4.1 [Non-thresholded Gene Set GSEA](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/4.1-Non%E2%80%90thresholded-gene-set-GSEA)
 
 4.2 [Enrichment maps of GSEA and gprofiler results](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/4.2-Enrichment-Maps-of-GSEA-and-g:profiler-results)
+
+4.3 [Investigating in more detail](https://github.com/bcb420-2024/Sara_Bjelobrk/wiki/4.3-Investigating-in-more-detail)
